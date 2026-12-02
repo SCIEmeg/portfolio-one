@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index</title>
+
+    <style>
+        :root {
+            --night-bordeaux: #590d22ff;
+            --dark-amaranth: #800f2fff;
+            --cherry-rose: #a4133cff;
+            --rosewood: #c9184aff;
+            --bubblegum-pink: #ff4d6dff;
+            --bubblegum-pink-2: #ff758fff;
+            --cotton-candy: #ff8fa3ff;
+            --cherry-blossom: #ffb3c1ff;
+            --pastel-pink: #ffccd5ff;
+            --lavender-blush: #fff0f3ff;
+            --dark-text: #2b2b2b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: var(--lavender-blush);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg,
+                    var(--night-bordeaux),
+                    var(--bubblegum-pink));
+            color: #fff;
+            padding: 2.5rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        nav {
+            background: var(--pastel-pink);
+            padding: 0.9rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--night-bordeaux);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            /* required for transform */
+            transition:
+                transform 0.2s ease,
+                color 0.2s ease;
+        }
+
+        nav a:hover {
+            transform: scale(1.15);
+            /* pop effect */
+            color: var(--bubblegum-pink);
+        }
+
+
+        section {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 900px;
+            margin: 2rem auto;
+            align-items: stretch;
+        }
+
+        @media (max-width: 768px) {
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        section h2 {
+            margin-bottom: 1rem;
+            color: var(--dark-amaranth);
+        }
+
+        .skills span {
+            display: inline-block;
+            background: var(--cherry-blossom);
+            padding: 0.5rem 1.1rem;
+            border-radius: 20px;
+            margin: 0.4rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--night-bordeaux);
+            cursor: default;
+
+            transition:
+                transform 0.2s ease,
+                box-shadow 0.2s ease,
+                background-color 0.2s ease;
+        }
+
+        .skills span:hover {
+            transform: scale(1.15);
+            /* pop */
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+            background-color: var(--cotton-candy);
+        }
+
+
+        .project {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            border-left: 5px solid var(--bubblegum-pink);
+            background: var(--pastel-pink);
+            border-radius: 8px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .project:hover {
+            transform: scale(1.03) translateY(-4px);
+            /* pop + lift */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+
+        .project h3 {
+            margin-bottom: 0.3rem;
+            color: var(--night-bordeaux);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.2rem;
+            background: var(--night-bordeaux);
+            color: #fff;
+            margin-top: 2rem;
+            font-weight: 600;
+        }
+
+        .profile-center {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .profile-center h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.3rem;
+            color: #fff;
+        }
+
+        .profile-center .tagline {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                margin: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>S Megha Bhatt</h1>
+        <p>Electronics and Communication Engineering Student</p>
+    </header>
+
+    <nav>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Electronics & Programming Enthusiast</h2>
+        <p>
+            I build practical solutions by combining circuit theory, data structures,
+            and modern programming techniques.
+        </p>
+    </section>
+
+    <div class="two-column">
+        <section>
+            <h2>About Me</h2>
+            <p>
+                I am an engineering student with a strong interest in electronics, circuit analysis,
+                data structures, and programming. I possess strong organizational and management
+                skills, effective leadership abilities, and a collaborative approach to
+                team-based problem solving.
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <span>C</span>
+                <span>C++</span>
+                <span>COMSOL</span>
+                <span>Ansys HFSS</span>                
+                <span>Circuit Analysis</span>
+                <span>MATLAB</span>
+                <span>Python</span>
+                <span>html</span>
+                <span>css</span>
+            </div>
+        </section>
+    </div>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>AI-Based Business Data Extraction Tool</h3>
+            <p>Extracts and organizes business data for market analysis.</p>
+        </div>
+
+        <div class="project">
+            <h3>RC & RL Circuit Analyzer</h3>
+            <p>Simulation and analysis of transient and steady-state circuits.</p>
+        </div>
+
+        <div class="project">
+            <h3>Power Electronics Inside an E-Vehicle</h3>
+            <p>MATLAB-based modeling of EV power flow and motor control.</p>
+        </div>
+
+        <div class="project">
+            <h3>Microstrip Patch Antenna (HFSS)</h3>
+            <p>Antenna design and radiation analysis using ANSYS HFSS.</p>
+        </div>
+
+        <div class="project">
+            <h3>Dual Band Antenna</h3>
+            <p>HFSS simulation of dual-band wireless antenna systems.</p>
+        </div>
+
+        <div class="project">
+            <h3>Drone Swarm Technology</h3>
+            <p>Study of swarm intelligence and autonomous coordination.</p>
+        </div>
+
+        <div class="project">
+            <h3>AI Product Review Analysis</h3>
+            <p>NLP-based sentiment analysis and ranking system.</p>
+        </div>
+
+        <div class="project">
+            <h3>Face Detection (OpenCV)</h3>
+            <p>Real-time face detection using machine learning techniques.</p>
+        </div>
+
+        <div class="project">
+            <h3>Water Quality Management (IoT)</h3>
+            <p>IoT-based monitoring with cloud alerts.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email:smeghabhatt13@gmail.com</p>
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/s-megha-bhatt-42a037247/" target="_blank">
+                https://www.linkedin.com/in/s-megha-bhatt-42a037247
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+        © 2025 S Megha Bhatt. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
